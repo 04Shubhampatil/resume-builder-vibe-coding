@@ -1,0 +1,15 @@
+Resume Builder Changes
+
+1. Fixed client build errors in AuthForm.tsx.
+2. Removed the missing @hookform/resolvers/zod import.
+3. Removed unused Controller, useQuery, loading, and error variables.
+4. Replaced the broken useQuery submit code with a normal fetch submit handler.
+5. Connected signup to /api/user/register and login to /api/user/login.
+6. Added form validation messages for name, email, and password.
+7. Replaced the test button in App.tsx with a simple resume builder auth screen.
+8. Added Vite dev proxy for /api requests to backend port 5500.
+9. Added basic responsive styling in index.css.
+10. Switched the auth form to native inputs and buttons to avoid the installed HeroUI prop mismatch.
+
+Small cleanup:
+- Fixed wording in form messages, including comma and spelling style where needed.
